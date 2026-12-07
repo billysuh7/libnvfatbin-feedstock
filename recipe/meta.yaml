@@ -1,5 +1,5 @@
 {% set name = "libnvfatbin" %}
-{% set version = "13.5.37" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "01fd609d8c55b8dc61dec3e658c423d0cc32a36b3d58f5baf981886bbdac85e0" %}  # [linux64]
-{% set sha256 = "b95a3220313b549c8e9dcf7f0f0c3b8e21271bb9f1b5c83a692a5f81fa9f736e" %}  # [aarch64]
-{% set sha256 = "6a9b69393380596f15682bce4326cf0f314cb9041cb5cb9451a6b3957fe6040f" %}  # [win64]
-{% set sha256 = "354eae8b0cdee659d107547c6438cfb67dcd5c6482e0a27ff80b086c1f0247a3" %}  # [win and arm64]
+{% set sha256 = "3ee2a787f29ddd2c3b6097144e7e83b9126ca2fd1e6f7ff051cac5a9cb5a0741" %}  # [linux64]
+{% set sha256 = "81b92f3dab2923c46db9f2146de8c8a08e84252ce2a5c922d1847be7357c6e8f" %}  # [aarch64]
+{% set sha256 = "f6299d84b0a03c75a3de565e232969948d12e61e66a6da2a5619531815ddc43d" %}  # [win64]
+{% set sha256 = "8d1d5f313eb26d905ea456b947fd11096a1fcc5004f51b3ea314fdc3bff01f6d" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
